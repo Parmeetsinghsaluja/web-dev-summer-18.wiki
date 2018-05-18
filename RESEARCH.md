@@ -13,7 +13,7 @@ It has been observed that nowadays usage of solar energy is increased dramatical
 We propose a robust business model and an efficient platform where users can buy, sell and share the energy.
 
 **Overview**<br>
-Assume a neighborhood where certain Residents are producing energy through Solar panels or other means and can sell excess energy to Residents needing energy. The transactions would be based on coins in each Resident's account. As per a pre-determined contract and rate, the coins would be debited from the consumer and credited to the producer, for a certain billing period. Each transaction would need to be atomic and added to a Block chain ledger for trust and verification. The network can include Banks to transact coins for Fiat currency (USD). The network can have Utility Company who can buy or provide energy through the network.
+Assume a neighborhood where certain Residents are producing energy through Solar panels or other means and can sell excess energy to Residents needing energy. The transactions would be based on coins in each Resident's account. As per a pre-determined contract and rate, the coins would be debited from the consumer and credited to the producer, for a certain billing period. Each transaction would need to be atomic and added to a Blockchain ledger for trust and verification. The network can include Banks to transact coins for Fiat currency (USD). The network can have Utility Company who can buy or provide energy through the network.
 
 **Target Audience**<br>
 - Resident of Neighbourhood
@@ -67,9 +67,14 @@ This web application aims to provide certain features for the aforementioned pro
 **Problem Statement**<br>
 Today in the society where we have a plethora of options in choosing between the variety a market has to offer, it is quite natural for a person to get confused while making decisions. The field of RESTAURANTS is no exception. We have a lot of options when it comes to choosing the restaurant where we can have food. The application for restaurant reviews can claim to solve this dilemma by providing a medium for the people to add their restaurants and for other people to view and review information associated with that restaurant.
 
-The application will run around 4 potential domain objects and 6 potential Users (including Admin and Anonymous).
+The application will run around 6 potential Users (including Admin and Anonymous).
 
 **Proposed Solution**<br>
+- In this application, each restaurant can either be added by a restaurant owner, by manually signing up and logging into the application or can be extracted by the OpenTable API. 
+- A restaurant owner can also add information associated with the restaurant, such as its location, menu items, the price for two, contact details, etc.
+- A restaurant owner can also add his/her restaurant to events, provided by an event provider.
+- A restaurant owner can also add offers to his/her restaurant for the customers, provided by the offer provider.
+- A customer can search for any restaurant, by name, city, state or country, and view its information. Along, with that, a customer can also favorite a restaurant, if he/she likes it and drop in reviews which can be viewed by the owner and other customers.
 
 **Target Audience/Users**<br>
 - Restaurant Owner 
@@ -78,7 +83,10 @@ The application will run around 4 potential domain objects and 6 potential Users
 - Offer Provider
 
 **Data Sources**<br>
-- OpenTable API
+- OpenTable API<br>
+- The endpoint of the API is:<br>
+[API Endpoint](https://opentable.herokuapp.com/)
+
 The OpenTable API is the database of the restaurants which are available across the world. The endpoint can be queried about the restaurants based on the id of the restaurant, the city of the restaurant and many other parameters.
 We will be using the API to search for the restaurant by the name of the restaurant and then render the information on the page.
 The user can view the details about that restaurant and then he can also write the review about that restaurant and follow the restaurant. The restaurants that will be followed by the user will be instantiated in the database so that person can view all the restaurants that he has followed or commented on.
