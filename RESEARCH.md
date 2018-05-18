@@ -40,7 +40,7 @@ Assume a neighborhood where certain Residents are producing energy through Solar
 Most professionals book their tickets and hotels via web applications on the go and hence, the tourists would prefer to have an application that allows them to navigate easily everywhere they go. 
 Here comes the need of a travel application that can include dictionaries, maps, and guides to different places of interest (cafés, restaurants, museums and other).
 Also, a major advantage of a majority of the travel companies, hotels, and aviation companies is that they can also profit from brand exposure, income increase, and other factors after such an application list their brand.
-So there should be an application that can cater to the needs of these domain of users.
+So there should be an application that can cater to the needs of this domain of users.
 
 **Proposed Solution**<br>
 This web application aims to provide certain features for the aforementioned problem statement, some key points of which are as follows:
@@ -61,3 +61,25 @@ This web application aims to provide certain features for the aforementioned pro
 - Expedia API
 - TripAdvisor API
 - Maps API
+
+## 3) Restaurant Review System
+
+**Problem Statement**<br>
+Today in the society where we have a plethora of options in choosing between the variety a market has to offer, it is quite natural for a person to get confused while making decisions. The field of RESTAURANTS is no exception. We have a lot of options when it comes to choosing the restaurant where we can have food. The application for restaurant reviews can claim to solve this dilemma by providing a medium for the people to add their restaurants and for other people to view and review information associated with that restaurant.
+
+The application will run around 4 potential domain objects and 6 potential Users (including Admin and Anonymous).
+
+**Proposed Solution**<br>
+
+**Target Audience/Users**<br>
+- Restaurant Owner 
+- Customer
+- Event Provider
+- Offer Provider
+
+**Data Sources**<br>
+- OpenTable API
+The OpenTable API is the database of the restaurants which are available across the world. The endpoint can be queried about the restaurants based on the id of the restaurant, the city of the restaurant and many other parameters.
+We will be using the API to search for the restaurant by the name of the restaurant and then render the information on the page.
+The user can view the details about that restaurant and then he can also write the review about that restaurant and follow the restaurant. The restaurants that will be followed by the user will be instantiated in the database so that person can view all the restaurants that he has followed or commented on.
+
