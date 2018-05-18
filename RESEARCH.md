@@ -6,7 +6,7 @@ Following are the three topics that we are considering for our project:
 
 ## 1) Decentralized Energy System
 
-**Problem Statement**  
+**Problem Statement**<br>
 It has been observed that nowadays usage of solar energy is increased dramatically. Many houses in the US are producing and consuming solar energy. Solar energy usage is also done by governments in every possible means. The world is moving toward Renewable Energy Source. But there is a common problem how to use the extra energy produced in every house. As solar energy can be stored in solar cells so it can be shared with the others. But to share it there doesn't exist a robust business model.
 
 **Proposed Solution**<br>
@@ -31,3 +31,29 @@ Service Company - Service Company provides installation and maintenance of the d
 Utility Company who can buy or provide energy through the network.
 
 ## 2) Travel Management System
+
+**Problem Statement**<br>
+Most professionals book their tickets and hotels via web applications on the go and hence, the tourists would prefer to have an application that allows them to navigate easily everywhere they go. 
+Here comes the need of a travel application that can include dictionaries, maps, and guides to different places of interest (cafés, restaurants, museums and other).
+Also, a major advantage of a majority of the travel companies, hotels, and aviation companies is that they can also profit from brand exposure, income increase, and other factors after such an application list their brand.
+So there should be an application that can cater to the needs of these domain of users.
+
+**Proposed Solution**<br>
+This web application aims to provide certain features for the aforementioned problem statement, some key points of which are as follows:
+- The users can book travel tickets and hotels.
+- The users can search for nearby places like restaurants, shopping malls, parks and other places of attractions.
+- The Airline companies can be associated with the application by listing their schedules of flights from given location to a given destination. 
+- The hotels can be associated with the application for listing their room availabilities.
+- The cafes/restaurants etc can be associated with the application for nearby places and attractions.
+
+**Target Audience/Users**<br>
+- User admin
+- Travellers
+- Airline/Bus companies
+- Cafe/Restaurant owners
+- Hotels
+
+**Data Sources**<br>
+- Expedia API
+- TripAdvisor API
+- Maps API
