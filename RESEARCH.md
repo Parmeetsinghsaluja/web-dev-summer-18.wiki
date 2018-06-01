@@ -1,6 +1,6 @@
 # Project research topics
 Following are the three topics that we are considering for our project:
-* Decentralized Energy System (preferred)
+* Decentralized Energy System 
 * Travel Management System
 * Restaurant Review System
 
