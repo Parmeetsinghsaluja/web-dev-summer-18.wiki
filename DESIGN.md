@@ -30,8 +30,9 @@ Domain Objects are<br>
 
 <br>
 Proposed API - Trip Advisor
-<br>
-API Description
+<br/>
+<br/>
+API Description -
 TripAdvisor Content API provided the following business details for accommodations, restaurants, and attractions:
 
 Location ID, name, address, latitude & longitude
@@ -39,5 +40,7 @@ Read reviews link, write-a-review link
 Overall rating, ranking, sub-ratings, awards, the number of reviews the rating is based on, rating bubbles image
 Price level symbol, accommodation category/subcategory, attraction type, restaurant cuisine(s)
 
-Class Diagram Link:
+<br/>
+Class Diagram Link: https://github.com/Parmeetsinghsaluja/web-dev-summer-18/blob/master/Design/Class_Diagram.png
+<br/>
 Sequence Diagram Link:
