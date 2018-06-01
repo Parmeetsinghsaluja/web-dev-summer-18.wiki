@@ -41,6 +41,9 @@ Overall rating, ranking, sub-ratings, awards, the number of reviews the rating i
 Price level symbol, accommodation category/subcategory, attraction type, restaurant cuisine(s)
 
 <br/>
-Class Diagram Link: https://github.com/Parmeetsinghsaluja/web-dev-summer-18/blob/master/Design/Class_Diagram.png
+Class Diagram Link: https://github.com/Parmeetsinghsaluja/web-dev-summer-18/blob/master/Design/Online%20Trip%20Management%20System%20Class%20Diagram.png
 <br/>
 Sequence Diagram Link:
+ - https://github.com/Parmeetsinghsaluja/web-dev-summer-18/blob/master/Design/Online%20Trip%20Management%20System%20Sequence%20Diagram%20System%20to%20External%20Interaqction%20(1).jpeg
+
+- https://github.com/Parmeetsinghsaluja/web-dev-summer-18/blob/master/Design/Online%20Trip%20Management%20System%20Sequence%20Diagram.jpg
