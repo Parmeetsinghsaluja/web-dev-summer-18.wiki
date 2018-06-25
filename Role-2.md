@@ -1,5 +1,5 @@
 ##TRAVISTA<br>
-TEST#2<br>
+ROLE#2<br>
 The role associated with the credentials bob/bob (username/password) is of the Restaurant Owner and can perform the following:
 
 The restaurant owner can choose from the NavBar, whether he/she wants to access information associated with the "Hotel", "Restaurant", "Car" or "Attractions" and can access information associated with each just like the customer does.
