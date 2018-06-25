@@ -1,5 +1,5 @@
 ##TRAVISTA<br>
-TEST#4<br>
+ROLE#4<br>
 The role associated with the credentials dan/dan (username/password) is of the Car Provider and can perform the following:
 
 The car provider can choose from the NavBar, whether he/she wants to access information associated with the "Hotel", "Restaurant", "Car" or "Attractions" and can access information associated with each just like the customer does.
