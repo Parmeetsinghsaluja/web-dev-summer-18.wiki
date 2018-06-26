@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 5<br>
+# TRAVISTA
+## TEST#5
 ### User views all other users related to the user
 
 Functionality: A customer can view all redeemed coupons in his profile on which he can view and contact the owner of the coupon i.e. the person who has added the coupon for his/her particular business. A customer can also view a hotel/restaurant/car owner's contact details and send them an email.
