@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-ROLE#3<br>
+# TRAVISTA
+## ROLE#3
 The role associated with the credentials charlie/charlie (username/password) is of the Hotel Owner and can perform the following:
 
 The hotel owner can choose from the NavBar, whether he/she wants to access information associated with the "Hotel", "Restaurant", "Car" or "Attractions" and can access information associated with each just like the customer does.
