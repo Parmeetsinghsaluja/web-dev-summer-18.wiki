@@ -1,5 +1,5 @@
 ##TRAVISTA<br>
-TEST#5<br>
+ADMIN ROLE<br>
 The role associated with the credentials admin/admin (username/password) is of the Admin and can perform the following:
 
 Admin can perform CRUD on all the domain objects and on all the roles.
