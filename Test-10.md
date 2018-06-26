@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 10<br>
+# TRAVISTA
+## TEST#10<br>
 ### Admin edits/updates a particular user
 
 Functionality: The admin can edit/update all the customers and owners (hotel, restaurant, car) by following the steps:
