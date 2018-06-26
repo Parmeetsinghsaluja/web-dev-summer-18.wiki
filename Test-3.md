@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 3<br>
+# TRAVISTA
+## TEST#3
 ### User views details of a particular domain object listed in the search results
 
 Functionality: Customer can search for our domain objects "Hotel", "Restaurant", "Car" and "Attractions" and can also view information associated with each domain object. The customer can also view/redeem coupons provided for a particular restaurant/hotel.<br>
