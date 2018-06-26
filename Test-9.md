@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 9<br>
+# TRAVISTA
+## TEST#9
 ### Admin lists all users
 
 Functionality: The admin can list all the customers and owners (hotel, restaurant, car) by following the steps:
