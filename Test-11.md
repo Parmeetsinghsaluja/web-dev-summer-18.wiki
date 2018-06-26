@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 11<br>
+# TRAVISTA
+## TEST#11
 ### Admin removes a user
 
 Functionality: The admin can delete the customers and owners (hotel, restaurant, car) by following the steps:
