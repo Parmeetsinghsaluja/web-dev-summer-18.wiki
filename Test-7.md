@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 7<br>
+# TRAVISTA
+## TEST#7
 ### A domain object related to another domain object
 
 Functionality: A "Hotel" can have many "Coupons" which can be redeemed by the customers.
