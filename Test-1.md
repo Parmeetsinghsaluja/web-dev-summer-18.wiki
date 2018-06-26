@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 1<br>
+# TRAVISTA
+## TEST#1
 ### User Related to another User<br>
 
 Functionality: Customer can contact the hotel owner, restaurant owner and car provider by sending them an email.<br>
