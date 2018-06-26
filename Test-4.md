@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 4<br>
+# TRAVISTA
+## TEST#4
 ### User views all domain objects related to the user
 
 Functionality: A restaurant/hotel/car owner can sign up his business and log into the application and can view his/her business (hotel, restaurant, car) in his profile, along with the coupons added for the hotel/business (if applicable for that particular business).
