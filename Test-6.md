@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 6<br>
+# TRAVISTA
+## TEST#6
 ### User related to a domain object
 
 Functionality: A hotel owner can sign up with the application to add/update/delete his hotel. He/she can also add coupons for his/her hotel which can be redeemed by the logged in customers. Similarly, for the restaurant owner. On the other hand, a logged in customer can view coupons associated with a hotel/restaurant and can also redeem them.
