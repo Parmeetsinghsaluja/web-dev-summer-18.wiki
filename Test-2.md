@@ -1,5 +1,5 @@
-##TRAVISTA<br>
-#TEST 2<br>
+# TRAVISTA
+## TEST#2
 ### User searches for list of domain objects that match a criteria<br>
 
 Functionality: Customer can search for our domain objects "Hotel", "Restaurant", "Car" and "Attractions" and can also view and redeem our another domain object "Hotel/Restaurant Coupons"<br>
