@@ -34,7 +34,7 @@ The user roles identified for the application are<br>
 - A hotel owner can also update and delete his/her hotel and its information.
 - **Cafe/Restaurant owners**:
 - A restaurant owner can register himself/herself with the application and add their restaurant to the application.<br>
-- In order to add a new restaurant in the application, the restaurant owner needs to signup with the application.<br>
+- In order to add a new restaurant in the application, the restaurant owner needs to signup with the application.
 - A restaurant owner can also update and delete his/her restaurant and its information.
 - **Car Providers**:
 - A car provider can register himself/herself with the application and add their car to the application for renting.<br>
