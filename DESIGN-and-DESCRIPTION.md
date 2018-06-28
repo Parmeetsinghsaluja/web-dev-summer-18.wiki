@@ -4,9 +4,9 @@ A major advantage of a majority of the hotels and restaurants is that they can a
 So there should be an application that can cater to the needs of this domain of users.
 
 This web application aims to provide certain features like:
-- The users can redeem coupons from various hotels and restaurants.
+- The users can redeem coupons from various hotels.
 - The users can search for nearby places like restaurants, shopping malls, parks and other places of attractions.
-- The users can contact car providers to rent a car for their trip.
+- The users can contact hotel/ restaurant owners and also car providers to rent a car for their trip.
 - The hotels can be associated with the application for listing their availability.
 
 <br/>
