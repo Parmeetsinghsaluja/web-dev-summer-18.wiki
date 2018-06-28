@@ -13,4 +13,4 @@ Using the terminal, navigate to the cloned folder and then navigate to the folde
 The application can then be viewed at Localhost:3000
 
 ## Heroku
-To run the application from heroku, open url: 
+To run the application from heroku, open url: http://webdev-travista-client.herokuapp.com/ 
