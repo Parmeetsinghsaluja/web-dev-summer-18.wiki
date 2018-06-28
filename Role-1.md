@@ -1,6 +1,6 @@
 # TRAVISTA
 ## ROLE#1
-The role associated with the credentials alice/alice (username/password) is of the Customer and can perform the following:<br>
+The role associated with the credentials **dan/dan (username/password)** is of the **Customer** and can perform the following:<br>
 1) The customer can choose from the NavBar, whether he/she wants to access information associated with the "Hotel", "Restaurant", "Car" or "Attractions".<br>
 2) Clicking on the "Hotel" link, the customer can search a hotel by its location and check-in and check-out dates and below can view a list of all associated hotels and its information.<br>
 3) For a particular hotel, he can click on the "Contact Owner" link to contact the owner but for that, the customer will have to signUp/SignIn with the application. Once, signed in, the customer can perform the aforementioned task.<br>
